@@ -1,0 +1,28 @@
+Task:
+Create Student CRUD APIs using:
+● Node.js
+● Express
+● MongoDB
+● Mongoose
+Student Schema:
+{
+name: String,
+marks: Number,
+course: String
+}
+
+APIs:
+● POST /students
+● GET /students
+● GET /students/:id
+● PUT /students/:id
+● DELETE /students/:id
+Constraints:
+● All fields required
+● marks must be greater than or equal to 0
+● Return proper status codes and error handling
+Bonus:
+Create API:
+GET /students/topper
+
+Return student having highest marks.
